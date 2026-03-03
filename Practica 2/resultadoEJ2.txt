@@ -1,0 +1,202 @@
+Deposito de Q3 (Saldo: Q103.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q95.00).
+
+Deposito de Q2 (Saldo: Q97.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q93.00).
+
+Deposito de Q3 (Saldo: Q96.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q88.00).
+
+Deposito de Q2 (Saldo: Q90.00).
+
+Deposito de Q3 (Saldo: Q93.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q89.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q81.00).
+
+Deposito de Q3 (Saldo: Q84.00).
+
+Deposito de Q2 (Saldo: Q86.00).
+
+Deposito de Q3 (Saldo: Q89.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q81.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q77.00).
+
+Deposito de Q3 (Saldo: Q80.00).
+
+Deposito de Q2 (Saldo: Q82.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q74.00).
+
+Deposito de Q3 (Saldo: Q77.00).
+
+Deposito de Q3 (Saldo: Q80.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q76.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q68.00).
+
+Deposito de Q2 (Saldo: Q70.00).
+
+Deposito de Q3 (Saldo: Q73.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q65.00).
+
+Deposito de Q3 (Saldo: Q68.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q64.00).
+
+Deposito de Q2 (Saldo: Q66.00).
+
+Deposito de Q3 (Saldo: Q69.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q61.00).
+
+Deposito de Q3 (Saldo: Q64.00).
+
+Deposito de Q2 (Saldo: Q66.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q58.00).
+
+Deposito de Q3 (Saldo: Q61.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q57.00).
+
+Deposito de Q3 (Saldo: Q60.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q52.00).
+
+Deposito de Q2 (Saldo: Q54.00).
+
+Deposito de Q3 (Saldo: Q57.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q53.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q45.00).
+
+Deposito de Q3 (Saldo: Q48.00).
+
+Deposito de Q2 (Saldo: Q50.00).
+
+Deposito de Q3 (Saldo: Q53.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q45.00).
+
+Deposito de Q3 (Saldo: Q48.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q44.00).
+
+Deposito de Q2 (Saldo: Q46.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q38.00).
+
+Deposito de Q3 (Saldo: Q41.00).
+
+Deposito de Q3 (Saldo: Q44.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q36.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q32.00).
+
+Deposito de Q2 (Saldo: Q34.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q26.00).
+
+Deposito de Q2 (Saldo: Q28.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q24.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q16.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q8.00).
+
+Deposito de Q2 (Saldo: Q10.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q6.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 rechazado (Fondos insuficientes, Saldo actual: Q6.00).
+
+Deposito de Q2 (Saldo: Q8.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 aceptado. (Saldo actual: Q0.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 rechazado (Fondos insuficientes, Saldo actual: Q0.00).
+
+Deposito de Q2 (Saldo: Q2.00).
+
+Procesado: Retiro de Q8 ...
+    > Retiro de Q8 rechazado (Fondos insuficientes, Saldo actual: Q2.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 rechazado (Fondos insuficientes, Saldo actual: Q2.00).
+
+Deposito de Q2 (Saldo: Q4.00).
+
+Deposito de Q2 (Saldo: Q6.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q2.00).
+
+Deposito de Q2 (Saldo: Q4.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q0.00).
+
+Deposito de Q2 (Saldo: Q2.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 rechazado (Fondos insuficientes, Saldo actual: Q2.00).
+
+Deposito de Q2 (Saldo: Q4.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 aceptado. (Saldo actual: Q0.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 rechazado (Fondos insuficientes, Saldo actual: Q0.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 rechazado (Fondos insuficientes, Saldo actual: Q0.00).
+
+Procesado: Retiro de Q4 ...
+    > Retiro de Q4 rechazado (Fondos insuficientes, Saldo actual: Q0.00).
+
+
+>> Saldo final: Q0.00
